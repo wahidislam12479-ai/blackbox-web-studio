@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>wahid Web Studio</title>
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#0c0c0c;color:white;font-family:Arial,sans-serif}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:#111;position:sticky;top:0;z-index:10}
+.logo{font-size:20px;font-weight:bold}
+.logo span{color:#ff7200}
+nav a{color:white;text-decoration:none;margin:8px;font-size:13px}
+.hero{text-align:center;padding:100px 20px;background:linear-gradient(135deg,#151515,#292018)}
+.tag{color:#ff7200;letter-spacing:3px;font-size:12px}
+.hero h1{font-size:48px;margin:20px 0}
+.hero h1 span{color:#ff7200}
+.hero p{color:#bbb;line-height:1.7}
+.btn{display:inline-block;background:#ff7200;color:white;padding:14px 23px;border-radius:5px;text-decoration:none;margin:12px 5px;border:0;cursor:pointer}
+.btn2{border:1px solid #ff7200;color:white;background:transparent}
+section{padding:65px 7%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:32px}
+.heading p{color:#aaa}
+.services,.projects,.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#191919;padding:25px;border:1px solid #333;border-radius:10px}
+.card h3{color:#ff8a28}
+.card p{color:#aaa;line-height:1.6;font-size:14px}
+.icon{font-size:30px}
+.about{background:#171717;text-align:center}
+.about p{color:#bbb;line-height:1.8;max-width:650px;margin:auto}
+.project{background:#191919;border-radius:10px;overflow:hidden;border:1px solid #333}
+.project img{width:100%;height:180px;object-fit:cover}
+.project div{padding:18px}
+.price{font-size:27px;color:#ff8a28;font-weight:bold}
+.contact{text-align:center;background:#171717}
+.contact p{color:#bbb}
+footer{text-align:center;background:#080808;padding:30px;color:#999}
+footer strong{color:#ff7200}
+@media(max-width:650px){
+ header{padding:16px 4%;flex-wrap:wrap;gap:12px}
+ nav{width:100%}
+ nav a{margin:5px;font-size:12px}
+ .hero h1{font-size:35px}
+ .services,.projects,.prices{grid-template-columns:1fr}
+ section{padding:45px 5%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">BLACKBOX<span>.</span> WEB STUDIO</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <p class="tag">WELCOME TO BLACKBOX WEB STUDIO</p>
+ <h1>We Build <span>Beautiful</span><br>Business Websites.</h1>
+ <p>We help businesses create a strong digital presence<br>with modern and responsive websites.</p>
+ <a href="#portfolio" class="btn">Explore Our Work</a>
+ <a href="#contact" class="btn btn2">Contact Us</a>
+</div>
+
+<section id="services">
+ <div class="heading">
+  <p class="tag">WHAT WE DO</p>
+  <h2>Our Services</h2>
+  <p>Digital solutions for growing businesses.</p>
+ </div>
+ <div class="services">
+  <div class="card">
+   <div class="icon">🌐</div>
+   <h3>Business Websites</h3>
+   <p>Modern websites for local shops and businesses.</p>
+  </div>
+  <div class="card">
+   <div class="icon">☕</div>
+   <h3>Cafe Websites</h3>
+   <p>Beautiful cafe menus, galleries and contact pages.</p>
+  </div>
+  <div class="card">
+   <div class="icon">📱</div>
+   <h3>Mobile Friendly</h3>
+   <p>Responsive designs for mobile, tablet and desktop.</p>
+  </div>
+ </div>
+</section>
+
+<section class="about">
+ <div class="heading">
+  <p class="tag">WHO WE ARE</p>
+  <h2>About BlackBox</h2>
+ </div>
+ <p>BlackBox Web Studio is a beginner-led web design project focused on helping businesses explore their online presence. We create clean, attractive and mobile-friendly website demos.</p>
+</section>
+
+<section id="portfolio">
+ <div class="heading">
+  <p class="tag">OUR PROJECTS</p>
+  <h2>Demo Portfolio</h2>
+  <p>Explore our sample website designs.</p>
+ </div>
+ <div class="projects">
+  <div class="project">
+   <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600" alt="Cafe">
+   <div>
+    <h3>The Coffee House</h3>
+    <p>Cafe Website Demo</p>
+    <span class="tag">COMPLETED DEMO</span>
+   </div>
+  </div>
+  <div class="project">
+   <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600" alt="Clothing">
+   <div>
+    <h3>Fashion Store</h3>
+    <p>Clothing Store Design Concept</p>
+    <span class="tag">SAMPLE CONCEPT</span>
+   </div>
+  </div>
+  <div class="project">
+   <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600" alt="Restaurant">
+   <div>
+    <h3>Food Corner</h3>
+    <p>Restaurant Website Concept</p>
+    <span class="tag">SAMPLE CONCEPT</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="pricing">
+ <div class="heading">
+  <p class="tag">SIMPLE PLANS</p>
+  <h2>Starting Packages</h2>
+  <p>Illustrative demo prices. Final quotes depend on requirements.</p>
+ </div>
+ <div class="prices">
+  <div class="card">
+   <h3>Starter</h3>
+   <div class="price">₹999</div>
+   <p>One-page website demo</p>
+   <p>Mobile-friendly layout</p>
+  </div>
+  <div class="card">
+   <h3>Business</h3>
+   <div class="price">₹1,999</div>
+   <p>Multi-section website</p>
+   <p>Contact and service sections</p>
+  </div>
+  <div class="card">
+   <h3>Premium</h3>
+   <div class="price">₹2,999</div>
+   <p>Custom website design</p>
+   <p>Additional features as agreed</p>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="heading">
+  <p class="tag">LET'S CONNECT</p>
+  <h2>Have a Project in Mind?</h2>
+  <p>Contact us to discuss your website requirements.</p>
+  <a class="btn" href="https://wa.me/910000000000">WhatsApp Enquiry</a>
+ </div>
+ <p>Email: your-email@example.com</p>
+</section>
+
+<footer>
+ <h3>BLACKBOX<span>.</span> WEB STUDIO</h3>
+ <p>Building Digital Experiences.</p>
+ <p>© 2026 BlackBox Web Studio | Demo Agency Website</p>
+</footer>
+
+</body>
+</html>
